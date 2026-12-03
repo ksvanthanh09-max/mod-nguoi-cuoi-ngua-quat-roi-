@@ -1,0 +1,6 @@
+{
+  "name": "whip-crack",
+  "version": "0.2.0",
+  "description": "A pixel man beside the message box cracks a whip over the chat at Claude each time you send a message",
+  "types": "./types/index.d.ts"
+}

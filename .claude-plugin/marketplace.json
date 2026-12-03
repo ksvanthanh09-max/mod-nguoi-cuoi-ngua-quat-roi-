@@ -1,0 +1,5 @@
+{
+  "name": "mod-nguoi-cuoi-ngua-quat-roi",
+  "owner": { "name": "ksvanthanh09-max" },
+  "plugins": [{ "name": "whip-crack", "source": "./" }]
+}
